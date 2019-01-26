@@ -17,3 +17,7 @@
 SLACK_OAUTH_ACCESS_TOKEN= ...
 SLACK_ANNOUNCEMENTS_CHANNEL_ID= ...
 ```
+
+- Then, go to the `/announcements` endpoint to view the announcements!
+
+![image](https://user-images.githubusercontent.com/1689183/51790952-c227cf80-2150-11e9-9bd9-c93821b15c9c.png)
